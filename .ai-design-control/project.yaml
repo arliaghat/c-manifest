@@ -1,0 +1,18 @@
+project:
+  name: "C Manifest"
+  product_owner: "Product Owner"
+  type: new
+repository:
+  provider: github
+  name: "arliaghat/c-manifest"
+  branch: main
+  visibility: public
+design_control:
+  skill_version: "0.1.1"
+  documentation_path: "docs/design-control/"
+  conversation_language: Persian
+  documentation_language: English
+lifecycle:
+  current_phase: null
+  last_approved_gate: null
+  approval_reference: null
